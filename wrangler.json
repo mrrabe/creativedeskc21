@@ -1,10 +1,10 @@
 {
-  // ...
+
   "d1_databases": [
     {
       "binding": "desk_binding",
       "database_id": "93bd24df-3b8d-45ca-bf69-9d2eea0b6b79"
     }
   ],
-  // ...
+
 }
